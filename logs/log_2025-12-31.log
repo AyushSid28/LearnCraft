@@ -1,0 +1,40 @@
+2025-12-31 18:04:45,702 - INFO - Generating question for topic History with difficulty medium
+2025-12-31 18:04:46,029 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:04:46,050 - INFO - Successfully parsed the question
+2025-12-31 18:04:46,050 - INFO - Generated valid MCQ Questions
+2025-12-31 18:04:46,050 - INFO - Generating question for topic History with difficulty medium
+2025-12-31 18:04:46,240 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:04:46,243 - INFO - Successfully parsed the question
+2025-12-31 18:04:46,243 - INFO - Generated valid MCQ Questions
+2025-12-31 18:04:46,243 - INFO - Generating question for topic History with difficulty medium
+2025-12-31 18:04:46,451 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:04:46,453 - INFO - Successfully parsed the question
+2025-12-31 18:04:46,454 - INFO - Generated valid MCQ Questions
+2025-12-31 18:04:46,454 - INFO - Generating question for topic History with difficulty medium
+2025-12-31 18:04:46,654 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:04:46,656 - INFO - Successfully parsed the question
+2025-12-31 18:04:46,656 - INFO - Generated valid MCQ Questions
+2025-12-31 18:04:46,656 - INFO - Generating question for topic History with difficulty medium
+2025-12-31 18:04:46,873 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:04:46,874 - INFO - Successfully parsed the question
+2025-12-31 18:04:46,875 - INFO - Generated valid MCQ Questions
+2025-12-31 18:07:32,026 - INFO - Generating question for topic Programming with difficulty medium
+2025-12-31 18:07:32,338 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:07:32,358 - INFO - Successfully parsed the question
+2025-12-31 18:07:32,358 - INFO - Generated valid MCQ Questions
+2025-12-31 18:07:32,358 - INFO - Generating question for topic Programming with difficulty medium
+2025-12-31 18:07:32,577 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:07:32,580 - INFO - Successfully parsed the question
+2025-12-31 18:07:32,580 - INFO - Generated valid MCQ Questions
+2025-12-31 18:07:32,580 - INFO - Generating question for topic Programming with difficulty medium
+2025-12-31 18:07:32,774 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:07:32,776 - INFO - Successfully parsed the question
+2025-12-31 18:07:32,776 - INFO - Generated valid MCQ Questions
+2025-12-31 18:07:32,776 - INFO - Generating question for topic Programming with difficulty medium
+2025-12-31 18:07:32,992 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:07:32,994 - INFO - Successfully parsed the question
+2025-12-31 18:07:32,994 - INFO - Generated valid MCQ Questions
+2025-12-31 18:07:32,994 - INFO - Generating question for topic Programming with difficulty medium
+2025-12-31 18:07:33,354 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 18:07:33,355 - INFO - Successfully parsed the question
+2025-12-31 18:07:33,355 - INFO - Generated valid MCQ Questions
